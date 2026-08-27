@@ -1,0 +1,12 @@
+# CMake / Ninja build output (both bootloader/ and application/ each have one)
+build/
+
+# CMake caches/generated files if ever configured in-place
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# Editor/tooling
+.vscode/
+
